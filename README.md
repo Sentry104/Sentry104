@@ -1,16 +1,24 @@
-## Hi there 👋
+## _"Rationalism isn't the only thing that drives human action. We are foolish creatures.."_
 
-<!--
-**Sentry104/Sentry104** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+![Saga of Tanya the Evil - light novel cover](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrIHgazaQ32VdapUvV5XTCNUuGNiIM-yzLdwHJbhzbEg&s=10)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<small>*- Saga of Tanya the Evil - light novel cover*<small/>
+
+### Quick info:
+```python
+class Info:
+    role    = "4th Year Computer Science Student"
+    langs   = ["Python 🐍", "C++ ➕"]
+
+    def current_mission(self):
+        return {
+          "🌱 Grow":      "Develop myself into something better.",
+          "🏫 Learn":     "Aquire new skills every month!",
+        }
+
+    def fun_facts(self):
+        return ["Loves fantasy and expansive worlds 🌍",
+                "Talks way too much 💬"]
+```
+
